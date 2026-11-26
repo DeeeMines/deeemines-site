@@ -123,6 +123,22 @@
       "type": "texte"
      },
      {
+      "nom": "genre",
+      "label": "Nature de l'image",
+      "type": "choix",
+      "options": [
+       [
+        "",
+        "Photographie"
+       ],
+       [
+        "visuel",
+        "Visuel de communication"
+       ]
+      ],
+      "aide": "Comme pour l'image principale : une photographie est recadrée, un visuel de communication s'affiche entier."
+     },
+     {
       "nom": "cadrage",
       "label": "Cadrage",
       "type": "choix",
@@ -163,6 +179,18 @@
     "label": "Texte du lien",
     "type": "texte",
     "aide": "Par défaut : « En savoir plus »."
+   },
+   {
+    "nom": "lien2",
+    "label": "Second lien externe",
+    "type": "texte",
+    "commun": true,
+    "aide": "Facultatif. Par exemple la source officielle en premier lien et la publication LinkedIn en second."
+   },
+   {
+    "nom": "lien_texte2",
+    "label": "Texte du second lien",
+    "type": "texte"
    }
   ]
  },

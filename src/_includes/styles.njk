@@ -408,6 +408,10 @@ main{display:block}
 .art-photos figure{margin:0}
 .art-photos img{width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:10px;display:block;
   box-shadow:0 0 0 1px var(--line)}
+/* Même règle que pour l'image de tête : un visuel de communication porte déjà
+   ses marges et son cadre, on l'affiche entier plutôt que recadré. */
+.art-photos img.ph-visuel{aspect-ratio:auto;object-fit:contain;border-radius:0;
+  box-shadow:none;width:auto;max-width:100%;max-height:560px;margin-inline:auto}
 .art-photos figcaption{margin-top:9px;font-size:13.2px;line-height:1.45;color:var(--soft)}
 @media(max-width:700px){.art-photos{grid-template-columns:1fr}}
 .people{display:grid;grid-template-columns:1fr 1fr;gap:clamp(24px,3vw,44px);margin-top:30px}

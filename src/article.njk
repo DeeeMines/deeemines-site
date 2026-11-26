@@ -36,8 +36,13 @@ eleventyComputed:
         <div class="art-corps">
           <p class="chapo">{{ paire.art.resume | sauts | safe }}</p>
           {{ paire.art.corps | markdown | safe }}
+          {#- Deux liens externes au plus : la source officielle, puis la
+              publication sur les réseaux. Chacun sur sa ligne. -#}
           {%- if paire.art.lien %}
           <p><a class="nlien" href="{{ paire.art.lien }}" target="_blank" rel="noopener">{{ paire.art.lien_texte or t.communs.divers.en_savoir_plus }} <span class="a">&#8594;</span></a></p>
+          {%- endif %}
+          {%- if paire.art.lien2 %}
+          <p><a class="nlien" href="{{ paire.art.lien2 }}" target="_blank" rel="noopener">{{ paire.art.lien_texte2 or t.communs.divers.en_savoir_plus }} <span class="a">&#8594;</span></a></p>
           {%- endif %}
         </div>
 
@@ -46,7 +51,7 @@ eleventyComputed:
         {%- if paire.art.photos and paire.art.photos.length %}
         <div class="art-photos{% if paire.art.photos.length == 1 %} art-photos-une{% endif %}">
           {%- for ph in paire.art.photos %}
-          <figure><img src="{{ ph.image }}" alt="{{ ph.legende or '' }}"
+          <figure><img class="{% if ph.genre == 'visuel' %}ph-visuel{% endif %}" src="{{ ph.image }}" alt="{{ ph.legende or '' }}"
                       style="object-position:center {{ ph.cadrage or '50%' }}">
             {%- if ph.legende %}<figcaption>{{ ph.legende }}</figcaption>{% endif %}
           </figure>

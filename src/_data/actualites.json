@@ -3,6 +3,38 @@
     "articles": [
       {
         "date": "Novembre 2026",
+        "categorie": "Distinction",
+        "slug": "prix-pepite-national",
+        "titre": "Lauréate du Prix PEPITE national 2026",
+        "resume": "Après le prix régional d'Île-de-France, DeeeMines figure parmi les lauréats nationaux du Prix PEPITE 2026, dans la catégorie « La tech qui change la donne ».",
+        "corps": "Le Prix PEPITE est organisé par le ministère de l'Enseignement supérieur, de la Recherche et de l'Espace, en partenariat avec Bpifrance. Il distingue les projets d'entreprise portés par des étudiants et de jeunes diplômés accompagnés par les pôles Pépite, partout en France. Cette treizième édition retient trente et un projets.\n\n## La tech qui change la donne\n\nDeeeMines figure dans ce groupe de huit projets. Pépite France résume le nôtre en une ligne : « Récupérer l'antimoine des déchets électroniques que l'Europe incinère : un procédé breveté pour la souveraineté industrielle. » L'entreprise y est présentée comme accompagnée par Pépite PSL.\n\n## Après le prix régional\n\nKristell Riou-Nivert avait reçu le Prix PEPITE start'up Île-de-France 2026 le 2 novembre, au siège de la Région à Saint-Ouen. [Nous l'avions raconté ici](/actualites/prix-pepite-ile-de-france/).",
+        "image": "/assets/pepite-national.jpg",
+        "genre": "",
+        "photos": [],
+        "lien": "https://www.pepite-france.fr/prix-pepite-2026-les-laureats/",
+        "lien_texte": "Voir les lauréats sur le site de Pépite France",
+        "cadrage": "25%",
+        "lien2": "https://www.linkedin.com/posts/deeemines_recyclage-souverainet%C3%A9-prixp%C3%A9pite2026-activity-7528827044546314240-60QV",
+        "lien_texte2": "Voir la publication LinkedIn"
+      },
+      {
+        "date": "Novembre 2026",
+        "categorie": "Partenariat",
+        "slug": "licence-fondation-psl",
+        "titre": "La Fondation PSL entrera au capital de DeeeMines, qui exploite le brevet",
+        "resume": "La Fondation PSL entrera prochainement au capital de DeeeMines. Les deux parties ont signé le 19 novembre 2026 le contrat de licence du procédé issu de l'Institut de Recherche de Chimie Paris.",
+        "corps": "Une entreprise deeptech naît dans un laboratoire, mais les brevets appartiennent à l'établissement de recherche. La licence est l'acte qui donne à l'entreprise le droit d'exploiter la technologie. Pour DeeeMines, c'est la condition du passage à l'industrie.\n\nLe procédé vient de plusieurs années de recherche à l'Institut de Recherche de Chimie Paris, laboratoire commun à Chimie ParisTech - PSL et au Centre national de la recherche scientifique.\n\n## Ce que la licence recouvre\n\nLe procédé est protégé par une famille de brevets. Il sépare et récupère trois ressources contenues dans les plastiques bromés : l'antimoine, métal critique pour l'Europe, les composés bromés et le polymère, qui redevient une matière recyclable. Il travaille à température ambiante et à pression atmosphérique. Ses solvants sont réemployés. Le rendement d'extraction de l'antimoine atteint 98 % au laboratoire.\n\nCes travaux ont été menés au sein de la Chaire Mines Urbaines, financée par l'éco-organisme ecosystem.\n\n## La Fondation PSL entre au capital\n\nDans la suite de cette licence, la Fondation PSL entrera prochainement au capital de DeeeMines.\n\nLa Fondation PSL et le Centre national de la recherche scientifique avaient déjà financé la prématuration du projet.\n\nL'entreprise figure par ailleurs parmi les [lauréats nationaux du Prix PEPITE 2026](/actualites/prix-pepite-national/).\n\nMerci à tout l'écosystème PSL, qui accompagne le projet depuis le laboratoire : Chimie ParisTech - PSL, Mines Paris - PSL, PSL Pépite, le Pôle PSL Innovation et PC'up, l'incubateur de l'ESPCI Paris.",
+        "image": "",
+        "genre": "",
+        "photos": [],
+        "lien": "https://psl.eu/actualites/luniversite-psl-et-la-fondation-psl-accompagnent-lessor-de-deeemines-et-de-sa",
+        "lien_texte": "Lire l'article de l'Université PSL",
+        "cadrage": "50%",
+        "lien2": "https://www.linkedin.com/pulse/lentrepreneuriat-de-luniversit%C3%A9-psl-se-distingue-%C3%A0-l%C3%A9chelle-v4oge/",
+        "lien_texte2": "Voir la newsletter du Pôle PSL Innovation"
+      },
+      {
+        "date": "Novembre 2026",
         "categorie": "Accompagnement",
         "slug": "wilco-one-cleantech",
         "titre": "DeeeMines rejoint WILCO Industry",
@@ -48,9 +80,11 @@
             "cadrage": "50%"
           }
         ],
-        "lien": "https://www.linkedin.com/feed/update/urn:li:activity:7523703728324022272",
-        "lien_texte": "Voir la publication LinkedIn",
-        "cadrage": "50%"
+        "lien": "https://www.iledefrance.fr/toutes-les-actualites/prix-pepite-ile-de-france-2026-deeemines-transforme-les-dechets-plastiques-en-ressources-strategiques",
+        "lien_texte": "Lire l'entretien sur le site de la Région Île-de-France",
+        "cadrage": "50%",
+        "lien2": "https://www.linkedin.com/feed/update/urn:li:activity:7523703728324022272",
+        "lien_texte2": "Voir la publication LinkedIn"
       },
       {
         "date": "Septembre 2026",
@@ -230,6 +264,38 @@
     "articles": [
       {
         "date": "November 2026",
+        "categorie": "Award",
+        "slug": "prix-pepite-national",
+        "titre": "Winner of the national PEPITE award 2026",
+        "resume": "After the Île-de-France regional award, DeeeMines is among the national winners of the 2026 PEPITE award, in the category « La tech qui change la donne ».",
+        "corps": "The PEPITE award is run by the French ministry for higher education, research and space, in partnership with Bpifrance. It recognises company projects led by students and recent graduates supported by the Pépite hubs across France. This thirteenth edition selected thirty-one projects.\n\n## Technology that changes the game\n\nDeeeMines is one of the eight projects in this group. Pépite France sums ours up in one line: recovering the antimony from the electronic waste that Europe incinerates, through a patented process, for industrial sovereignty. The company is listed there as supported by Pépite PSL.\n\n## After the regional award\n\nKristell Riou-Nivert received the 2026 PEPITE start'up Île-de-France award on 2 November, at the region's headquarters in Saint-Ouen. [We wrote about it here](/en/news/prix-pepite-ile-de-france/).",
+        "image": "/assets/pepite-national.jpg",
+        "genre": "",
+        "photos": [],
+        "lien": "https://www.pepite-france.fr/prix-pepite-2026-les-laureats/",
+        "lien_texte": "See the winners on the Pépite France website",
+        "cadrage": "25%",
+        "lien2": "https://www.linkedin.com/posts/deeemines_recyclage-souverainet%C3%A9-prixp%C3%A9pite2026-activity-7528827044546314240-60QV",
+        "lien_texte2": "See the LinkedIn post"
+      },
+      {
+        "date": "November 2026",
+        "categorie": "Partnership",
+        "slug": "licence-fondation-psl",
+        "titre": "The Fondation PSL will take a stake in DeeeMines, which now holds the patent licence",
+        "resume": "The Fondation PSL will soon take a stake in DeeeMines. On 19 November 2026 the two parties signed the licence agreement for the process developed at the Institut de Recherche de Chimie Paris.",
+        "corps": "A deeptech company is born in a laboratory, but the patents belong to the research institution. The licence is the act that gives the company the right to use the technology. For DeeeMines, it is the condition for moving to industry.\n\nThe process comes from several years of research at the Institut de Recherche de Chimie Paris, a joint laboratory of Chimie ParisTech - PSL and the French national centre for scientific research.\n\n## What the licence covers\n\nThe process is protected by a family of patents. It separates and recovers three resources held in brominated plastics: antimony, a critical metal for Europe, the brominated compounds and the polymer, which becomes a recyclable material again. It works at room temperature and at atmospheric pressure. Its solvents are reused. The antimony extraction yield reaches 98 % in the laboratory.\n\nThis work was carried out within the Urban Mining Chair, funded by the producer responsibility organisation ecosystem.\n\n## The Fondation PSL takes a stake\n\nFollowing this licence, the Fondation PSL will soon enter the capital of DeeeMines.\n\nThe Fondation PSL and the French national centre for scientific research had already funded the pre-maturation of the project.\n\nThe company is also among the [national winners of the 2026 PEPITE award](/en/news/prix-pepite-national/).\n\nOur thanks go to the whole PSL ecosystem, which has supported the project since the laboratory: Chimie ParisTech - PSL, Mines Paris - PSL, PSL Pépite, the Pôle PSL Innovation and PC'up, the ESPCI Paris incubator.",
+        "image": "",
+        "genre": "",
+        "photos": [],
+        "lien": "https://psl.eu/actualites/luniversite-psl-et-la-fondation-psl-accompagnent-lessor-de-deeemines-et-de-sa",
+        "lien_texte": "Read the Université PSL article",
+        "cadrage": "50%",
+        "lien2": "https://www.linkedin.com/pulse/lentrepreneuriat-de-luniversit%C3%A9-psl-se-distingue-%C3%A0-l%C3%A9chelle-v4oge/",
+        "lien_texte2": "See the Pôle PSL Innovation newsletter"
+      },
+      {
+        "date": "November 2026",
         "categorie": "Support",
         "slug": "wilco-one-cleantech",
         "titre": "DeeeMines joins WILCO Industry",
@@ -275,9 +341,11 @@
             "cadrage": "50%"
           }
         ],
-        "lien": "https://www.linkedin.com/feed/update/urn:li:activity:7523703728324022272",
-        "lien_texte": "See the LinkedIn post",
-        "cadrage": "50%"
+        "lien": "https://www.iledefrance.fr/toutes-les-actualites/prix-pepite-ile-de-france-2026-deeemines-transforme-les-dechets-plastiques-en-ressources-strategiques",
+        "lien_texte": "Read the interview on the Île-de-France region's website",
+        "cadrage": "50%",
+        "lien2": "https://www.linkedin.com/feed/update/urn:li:activity:7523703728324022272",
+        "lien_texte2": "See the LinkedIn post"
       },
       {
         "date": "September 2026",
