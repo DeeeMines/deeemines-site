@@ -2,12 +2,44 @@
   "fr": {
     "articles": [
       {
+        "date": "Décembre 2026",
+        "categorie": "Accompagnement",
+        "slug": "women-techeu",
+        "titre": "DeeeMines rejoint la cohorte 5 de Women TechEU",
+        "resume": "Women TechEU est le programme de l'Union européenne pour les entreprises deeptech dirigées par des femmes. Il apporte jusqu'à 75 000 euros de subvention non dilutive et six mois d'accompagnement.",
+        "corps": "## Ce que le programme apporte\n\nWomen TechEU est financé par l'Union européenne. Il s'adresse aux entreprises deeptech dirigées par des femmes. Chaque entreprise retenue reçoit jusqu'à 75 000 euros de subvention non dilutive et six mois d'accompagnement. DeeeMines fait partie de la cohorte 5, qui a retenu 3,6 % des candidatures déposées en Europe.\n\n## Pourquoi un tel programme\n\nEn Europe, seules deux entreprises deeptech sur dix sont fondées par des femmes. Ces entreprises captent 10 % du capital-risque, d'après la Commission européenne.\n\n## Ce que nous allons en faire\n\nLa subvention et l'accompagnement vont au même endroit que le reste de nos efforts : le passage du laboratoire au pilote industriel. Notre procédé breveté récupère l'antimoine, métal critique pour l'Europe, dans les plastiques ignifugés aujourd'hui incinérés, qu'il s'agisse de câbles, d'électronique ou de bâches.\n\nCe procédé est issu des travaux menés au sein de la Chaire Mines Urbaines à Chimie ParisTech - PSL, avec Morvan Gaudin, Grégory Lefèvre, Vincent Semetey et Frédéric Rousseau.",
+        "image": "/assets/women-techeu.jpg",
+        "genre": "visuel",
+        "photos": [],
+        "lien": "https://eismea.ec.europa.eu/programmes/european-innovation-ecosystems/women-techeu_en",
+        "lien_texte": "Le programme sur le site de la Commission européenne",
+        "lien2": "https://www.linkedin.com/feed/update/urn:li:activity:7534281957472612352",
+        "lien_texte2": "Voir la publication LinkedIn",
+        "cadrage": "50%"
+      },
+      {
+        "date": "Novembre 2026",
+        "categorie": "Colloque",
+        "slug": "antimony-days-2026",
+        "titre": "Antimony Days 2026 : DeeeMines citée par la filière européenne",
+        "resume": "Morvan Gaudin et Kristell Riou-Nivert étaient à Bruxelles les 24 et 25 novembre. Raymond Devaux, président de l'association internationale de l'antimoine, a cité DeeeMines parmi les projets capables d'en recycler des centaines de tonnes.",
+        "corps": "## Des textes aux usines\n\n« Less blah blah, more boom boom. » La formule de Wim De Vos, directeur général de Campine, a fait sourire la salle. Elle résume l'enjeu de ces deux journées : passer des déclarations aux installations.\n\nL'Union européenne importe la totalité de son antimoine primaire. Les prix ont chuté, la dépendance non. Il faut cinq ans pour obtenir un permis d'usine en Europe, quand huit usines ont ouvert en moins d'un an en Asie du Sud-Est.\n\n## Les cinq demandes de la filière\n\nL'International Antimony Association, l'association internationale de la filière, porte cinq demandes :\n\n- une réglementation au service de la production européenne ;\n- une chaîne d'approvisionnement bâtie en Europe ;\n- l'antimoine déjà en circulation reconnu comme ressource stratégique ;\n- des réserves stratégiques traitées comme des infrastructures ;\n- l'antimoine au cœur de la diplomatie européenne des matières premières.\n\n## L'antimoine en circulation, c'est celui que nous récupérons\n\nLa troisième demande nous concerne directement. L'antimoine déjà en circulation est celui que notre procédé breveté extrait des plastiques ignifugés des déchets électroniques, aujourd'hui incinérés. Raymond Devaux, président de l'association, a cité DeeeMines parmi les projets qui pourraient en recycler des centaines de tonnes.\n\nMorvan Gaudin et Kristell Riou-Nivert représentaient DeeeMines à Bruxelles. Merci à l'association et aux acteurs de la filière pour leur accueil.",
+        "image": "/assets/antimony-days-2026.jpg",
+        "genre": "",
+        "photos": [],
+        "lien": "",
+        "lien_texte": "",
+        "lien2": "",
+        "lien_texte2": "",
+        "cadrage": "50%"
+      },
+      {
         "date": "Novembre 2026",
         "categorie": "Distinction",
         "slug": "prix-pepite-national",
         "titre": "Lauréate du Prix PEPITE national 2026",
         "resume": "Après le prix régional d'Île-de-France, DeeeMines figure parmi les lauréats nationaux du Prix PEPITE 2026, dans la catégorie « La tech qui change la donne ».",
-        "corps": "Le Prix PEPITE est organisé par le ministère de l'Enseignement supérieur, de la Recherche et de l'Espace, en partenariat avec Bpifrance. Il distingue les projets d'entreprise portés par des étudiants et de jeunes diplômés accompagnés par les pôles Pépite, partout en France. Cette treizième édition retient trente et un projets.\n\n## La tech qui change la donne\n\nDeeeMines figure dans ce groupe de huit projets. Pépite France résume le nôtre en une ligne : « Récupérer l'antimoine des déchets électroniques que l'Europe incinère : un procédé breveté pour la souveraineté industrielle. » L'entreprise y est présentée comme accompagnée par Pépite PSL.\n\n## Après le prix régional\n\nKristell Riou-Nivert avait reçu le Prix PEPITE start'up Île-de-France 2026 le 2 novembre, au siège de la Région à Saint-Ouen. [Nous l'avions raconté ici](/actualites/prix-pepite-ile-de-france/).",
+        "corps": "Le Prix PEPITE est organisé par le ministère de l'Enseignement supérieur, de la Recherche et de l'Espace, en partenariat avec Bpifrance. Il distingue les projets d'entreprise portés par des étudiants et de jeunes diplômés accompagnés par les pôles Pépite, partout en France. Cette treizième édition retient trente et un projets.\n\n## La tech qui change la donne\n\nDeeeMines figure dans ce groupe de huit projets. Pépite France résume le nôtre en une ligne : « Récupérer l'antimoine des déchets électroniques que l'Europe incinère : un procédé breveté pour la souveraineté industrielle. » L'entreprise y est présentée comme accompagnée par Pépite PSL.\n\n## Après le prix régional\n\nKristell Riou-Nivert avait reçu le Prix PEPITE start'up Île-de-France 2026 le 2 novembre, au siège de la Région à Saint-Ouen. [Nous l'avions raconté ici](/actualites/prix-pepite-ile-de-france/).\n\n## Le ministère donne la parole à Kristell Riou-Nivert\n\nLe 9 décembre 2026, le ministère de l'Enseignement supérieur, de la Recherche et de l'Espace a publié une vidéo sur deux lauréats du Prix PEPITE. Kristell Riou-Nivert y présente DeeeMines et la récupération des métaux critiques dans les déchets électroniques. Le ministère revient aussi sur le prix [sur le site Étudiant.gouv](https://www.etudiant.gouv.fr/fr/faire-germer-des-projets-entrepreneuriaux-avec-le-prix-pepite-3434).",
         "image": "/assets/pepite-national.jpg",
         "genre": "",
         "photos": [],
@@ -59,6 +91,29 @@
         "lien": "https://www.linkedin.com/feed/update/urn:li:activity:7526255819278000128",
         "lien_texte": "Voir l'annonce sur LinkedIn",
         "cadrage": "50%"
+      },
+      {
+        "date": "Novembre 2026",
+        "categorie": "Distinction",
+        "slug": "prix-jury-polymeris",
+        "titre": "Prix du jury à la Journée du Financement de Polymeris",
+        "resume": "Le 10 novembre 2026, huit entreprises en levée de fonds ont présenté leur projet devant des financeurs, à l'invitation de Polymeris. Le jury a remis son prix à DeeeMines.",
+        "corps": "## Huit projets devant des financeurs\n\nLa deuxième Journée du Financement de Polymeris s'est tenue le 10 novembre 2026 dans les locaux du Crédit Coopératif, à Nanterre. Elle a réuni une cinquantaine de participants : financeurs publics et privés, industriels, jeunes entreprises et entreprises de taille moyenne de la filière.\n\nHuit entreprises en phase de levée de fonds y ont présenté leur projet. Le jury, composé d'Axel Detammaecker pour le Crédit Coopératif, de Christophe Perrin pour PNO Innovation et de Sylvie Charrel pour Polymeris, a remis son prix à DeeeMines. Le prix du public est allé à Alterskin.\n\nLe prix comprend une année d'adhésion à Polymeris et une demi-journée d'accompagnement par un expert référencé par le pôle.\n\n## Dans le prolongement de l'adhésion\n\nDeeeMines est adhérente de Polymeris, le pôle de compétitivité des caoutchoucs, des plastiques et des composites, depuis septembre 2026. [Nous l'avions raconté ici](/actualites/adhesion-polymeris/).",
+        "image": "/assets/polymeris-prix.jpg",
+        "genre": "",
+        "photos": [
+          {
+            "image": "/assets/polymeris-laureats.jpg",
+            "legende": "",
+            "genre": "",
+            "cadrage": "50%"
+          }
+        ],
+        "lien": "",
+        "lien_texte": "",
+        "lien2": "",
+        "lien_texte2": "",
+        "cadrage": "25%"
       },
       {
         "date": "Novembre 2026",
@@ -263,12 +318,44 @@
   "en": {
     "articles": [
       {
+        "date": "December 2026",
+        "categorie": "Support",
+        "slug": "women-techeu",
+        "titre": "DeeeMines joins cohort 5 of Women TechEU",
+        "resume": "Women TechEU is the European Union programme for deeptech companies led by women. It brings up to 75,000 euros of non-dilutive funding and six months of support.",
+        "corps": "## What the programme brings\n\nWomen TechEU is funded by the European Union. It is open to deeptech companies led by women. Each company selected receives up to 75,000 euros of non-dilutive funding and six months of support. DeeeMines is part of cohort 5, which selected 3.6 % of the applications filed in Europe.\n\n## Why the programme exists\n\nIn Europe, only two deeptech companies out of ten are founded by women. Those companies receive 10 % of venture capital, according to the European Commission.\n\n## What we will do with it\n\nThe grant and the support go where the rest of our effort goes: moving from the laboratory to the industrial pilot. Our patented process recovers antimony, a critical metal for Europe, from the flame-retarded plastics that are burned today, whether they come from cables, electronics or tarpaulins.\n\nThe process comes from the work carried out within the Urban Mining Chair at Chimie ParisTech - PSL, with Morvan Gaudin, Grégory Lefèvre, Vincent Semetey and Frédéric Rousseau.",
+        "image": "/assets/women-techeu.jpg",
+        "genre": "visuel",
+        "photos": [],
+        "lien": "https://eismea.ec.europa.eu/programmes/european-innovation-ecosystems/women-techeu_en",
+        "lien_texte": "The programme on the European Commission website",
+        "lien2": "https://www.linkedin.com/feed/update/urn:li:activity:7534281957472612352",
+        "lien_texte2": "See the LinkedIn post",
+        "cadrage": "50%"
+      },
+      {
+        "date": "November 2026",
+        "categorie": "Conference",
+        "slug": "antimony-days-2026",
+        "titre": "Antimony Days 2026: DeeeMines named by the European industry",
+        "resume": "Morvan Gaudin and Kristell Riou-Nivert were in Brussels on 24 and 25 November. Raymond Devaux, president of the International Antimony Association, named DeeeMines among the projects that could recycle hundreds of tonnes of it.",
+        "corps": "## From texts to factories\n\n\"Less blah blah, more boom boom.\" The phrase from Wim De Vos, chief executive of Campine, made the room smile. It sums up what these two days were about: moving from statements to plants.\n\nThe European Union imports all of its primary antimony. Prices have fallen, the dependence has not. It takes five years to obtain a plant permit in Europe, while eight plants opened in less than a year in South-East Asia.\n\n## Five asks from the industry\n\nThe International Antimony Association puts forward five asks:\n\n- rules that serve European production;\n- a supply chain built in Europe;\n- the antimony already in circulation recognised as a strategic resource;\n- strategic reserves treated as infrastructure;\n- antimony at the heart of European raw material diplomacy.\n\n## The antimony in circulation is the one we recover\n\nThe third ask concerns us directly. The antimony already in circulation is the one our patented process takes out of the flame-retarded plastics of electronic waste, which are burned today. Raymond Devaux, president of the association, named DeeeMines among the projects that could recycle hundreds of tonnes of it.\n\nMorvan Gaudin and Kristell Riou-Nivert represented DeeeMines in Brussels. Our thanks go to the association and to the industry for their welcome.",
+        "image": "/assets/antimony-days-2026.jpg",
+        "genre": "",
+        "photos": [],
+        "lien": "",
+        "lien_texte": "",
+        "lien2": "",
+        "lien_texte2": "",
+        "cadrage": "50%"
+      },
+      {
         "date": "November 2026",
         "categorie": "Award",
         "slug": "prix-pepite-national",
         "titre": "Winner of the national PEPITE award 2026",
         "resume": "After the Île-de-France regional award, DeeeMines is among the national winners of the 2026 PEPITE award, in the category « La tech qui change la donne ».",
-        "corps": "The PEPITE award is run by the French ministry for higher education, research and space, in partnership with Bpifrance. It recognises company projects led by students and recent graduates supported by the Pépite hubs across France. This thirteenth edition selected thirty-one projects.\n\n## Technology that changes the game\n\nDeeeMines is one of the eight projects in this group. Pépite France sums ours up in one line: recovering the antimony from the electronic waste that Europe incinerates, through a patented process, for industrial sovereignty. The company is listed there as supported by Pépite PSL.\n\n## After the regional award\n\nKristell Riou-Nivert received the 2026 PEPITE start'up Île-de-France award on 2 November, at the region's headquarters in Saint-Ouen. [We wrote about it here](/en/news/prix-pepite-ile-de-france/).",
+        "corps": "The PEPITE award is run by the French ministry for higher education, research and space, in partnership with Bpifrance. It recognises company projects led by students and recent graduates supported by the Pépite hubs across France. This thirteenth edition selected thirty-one projects.\n\n## Technology that changes the game\n\nDeeeMines is one of the eight projects in this group. Pépite France sums ours up in one line: recovering the antimony from the electronic waste that Europe incinerates, through a patented process, for industrial sovereignty. The company is listed there as supported by Pépite PSL.\n\n## After the regional award\n\nKristell Riou-Nivert received the 2026 PEPITE start'up Île-de-France award on 2 November, at the region's headquarters in Saint-Ouen. [We wrote about it here](/en/news/prix-pepite-ile-de-france/).\n\n## The ministry gives Kristell Riou-Nivert the floor\n\nOn 9 December 2026, the French ministry for higher education, research and space published a video about two winners of the PEPITE award. Kristell Riou-Nivert presents DeeeMines in it, and the recovery of critical metals from electronic waste. The ministry also presents the award [on the Étudiant.gouv website](https://www.etudiant.gouv.fr/fr/faire-germer-des-projets-entrepreneuriaux-avec-le-prix-pepite-3434).",
         "image": "/assets/pepite-national.jpg",
         "genre": "",
         "photos": [],
@@ -320,6 +407,29 @@
         "lien": "https://www.linkedin.com/feed/update/urn:li:activity:7526255819278000128",
         "lien_texte": "See the opening on LinkedIn",
         "cadrage": "50%"
+      },
+      {
+        "date": "November 2026",
+        "categorie": "Award",
+        "slug": "prix-jury-polymeris",
+        "titre": "Jury prize at the Polymeris funding day",
+        "resume": "On 10 November 2026, eight companies raising funds presented their project to funders, at the invitation of Polymeris. The jury gave its prize to DeeeMines.",
+        "corps": "## Eight projects in front of funders\n\nThe second Polymeris funding day was held on 10 November 2026 at the offices of Crédit Coopératif, in Nanterre. It brought together about fifty people: public and private funders, industrial companies, young companies and mid-sized firms from the industry.\n\nEight companies in the middle of a fundraising round presented their project. The jury, made up of Axel Detammaecker for Crédit Coopératif, Christophe Perrin for PNO Innovation and Sylvie Charrel for Polymeris, gave its prize to DeeeMines. The audience prize went to Alterskin.\n\nThe prize includes a year of Polymeris membership and a half-day with an expert from the cluster's panel.\n\n## Following on from the membership\n\nDeeeMines has been a member of Polymeris, the competitiveness cluster for rubber, plastics and composites, since September 2026. [We wrote about it here](/en/news/adhesion-polymeris/).",
+        "image": "/assets/polymeris-prix.jpg",
+        "genre": "",
+        "photos": [
+          {
+            "image": "/assets/polymeris-laureats.jpg",
+            "legende": "",
+            "genre": "",
+            "cadrage": "50%"
+          }
+        ],
+        "lien": "",
+        "lien_texte": "",
+        "lien2": "",
+        "lien_texte2": "",
+        "cadrage": "25%"
       },
       {
         "date": "November 2026",

@@ -81,12 +81,26 @@ function lecteur(lien) {
   return '';
 }
 
+/* Typographie française : devant les deux-points, le point-virgule, le point
+   d'interrogation et le point d'exclamation, et après un guillemet ouvrant,
+   l'espace doit être insécable. Sans cela le signe se retrouve seul en début
+   de ligne quand le texte est justifié. On remplace donc l'espace ordinaire
+   saisie dans l'administration par une espace fine insécable (U+202F), sauf
+   devant les deux-points, où l'usage veut l'espace insécable ordinaire. */
+function ponctuation(t) {
+  return t
+    .replace(/ +:/g, ' :')
+    .replace(/ +([;!?])/g, ' $1')
+    .replace(/« +/g, '« ')
+    .replace(/ +»/g, ' »');
+}
+
 module.exports = function (eleventyConfig) {
   // L'administration est recopiée telle quelle, jamais interprétée
   eleventyConfig.ignores.add('src/admin/**');
 
   eleventyConfig.addFilter('hauteurLogo', hauteurLogo);
-  eleventyConfig.addFilter('markdown', (t) => (t ? md.render(String(t)) : ''));
+  eleventyConfig.addFilter('markdown', (t) => (t ? md.render(ponctuation(String(t))) : ''));
   eleventyConfig.addFilter('adresse', adresse);
   eleventyConfig.addFilter('lecteur', lecteur);
   // Un retour à la ligne saisi dans l'administration doit se voir à l'écran :
